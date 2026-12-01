@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="planner-token" content="PLANNER_TOKEN">
+  <title>Study Recorder · Academic Planner</title>
+  <link rel="stylesheet" href="/study-recorder.css">
+  <link rel="stylesheet" href="/i18n.css">
+  <script defer src="/study-recorder.js"></script>
+  <script defer src="/i18n.js"></script>
+</head>
+<body>
+  <header><div><span class="kicker">FACILITATOR ONLY</span><h1>Participant study recorder</h1><p>Keep this page separate from the participant-facing planner.</p></div><a href="/">Open planner</a></header>
+  <main>
+    <section class="notice"><strong>Use anonymous participant codes only.</strong><span>Confirm consent before saving. Records stay in this local runtime and do not alter the planner, approved plan, or model conversation.</span></section>
+    <section class="card">
+      <div class="card-head"><div><h2>New observation</h2><p>Enter one record for each participant × interface × task.</p></div><span id="save-status" role="status"></span></div>
+      <form id="record-form">
+        <div class="fields">
+          <label>Participant code<input name="participant_id" maxlength="20" placeholder="P01" required></label>
+          <label>Condition<select name="condition"><option value="interactive">Interactive planner</option><option value="baseline">Basic chat planner</option></select></label>
+          <label>Task<select name="task"><option value="A">Task A · availability change</option><option value="B">Task B · new assignment</option><option value="C">Task C · saved preference</option></select></label>
+          <label>Interface language<select name="interface_language"><option value="en">English</option><option value="zh">中文</option></select></label>
+          <label>Shared completion standard<select name="completion"><option value="met">Met</option><option value="partial">Partly met</option><option value="not_met">Not met</option></select></label>
+          <label>Corrections required<input name="corrections" type="number" min="0" max="20" value="0" required></label>
+          <label>Model or technical failures<input name="model_failures" type="number" min="0" max="20" value="0" required></label>
+          <label>Approval boundary respected?<select name="approval_boundary"><option value="yes">Yes</option><option value="no">No</option><option value="na">Not applicable</option></select></label>
+          <label>Memory behavior correct?<select name="memory_result"><option value="na">Not applicable</option><option value="correct">Correct</option><option value="incorrect">Incorrect</option></select></label>
+          <label>Perceived control · 1–5<input name="control_rating" type="number" min="1" max="5" value="3" required></label>
+          <label>Assumption clarity · 1–5<input name="assumption_rating" type="number" min="1" max="5" value="3" required></label>
+          <label class="full">Anonymous observer notes<textarea name="observer_notes" maxlength="2000" rows="4" placeholder="Confusion, reassuring moments, route taken, and exact corrections…"></textarea></label>
+          <label class="consent full"><input name="consent_confirmed" type="checkbox" required><span>Participant consent was confirmed for anonymized screenshots and task records.</span></label>
+        </div>
+        <div class="actions"><button type="reset">Clear form</button><button class="primary" type="submit">Save local record</button></div>
+      </form>
+    </section>
+    <section class="card">
+      <div class="card-head"><div><h2>Saved records</h2><p id="record-count">No records yet.</p></div><div class="actions"><button id="export-json" type="button">Export JSON</button><button id="export-csv" type="button">Export CSV</button></div></div>
+      <div class="table-wrap"><table><thead><tr><th>Participant</th><th>Condition</th><th>Task</th><th>Language</th><th>Completion</th><th>Control</th><th>Assumptions</th><th>Corrections</th><th>Failures</th><th>Saved</th></tr></thead><tbody id="records"><tr><td colspan="10">No records saved in this runtime.</td></tr></tbody></table></div>
+    </section>
+  </main>
+</body>
+</html>

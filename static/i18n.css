@@ -1,0 +1,12 @@
+.language-switch { position:sticky; top:0; z-index:90; display:flex; justify-content:flex-end; align-items:center; flex-wrap:wrap; gap:8px 18px; padding:10px 24px; background:#f2f7f3; border-bottom:1px solid #d9e3db; color:#224b40; font:14px system-ui,sans-serif; }
+.language-switch label { display:flex; align-items:center; gap:10px; white-space:nowrap; }
+.language-switch select { width:auto; padding:6px 12px; border:1px solid #a9bfb1; border-radius:6px; background:white; color:#224b40; }
+.language-switch small { font-size:12px; max-width:640px; }
+body:has(.sidebar) > .language-switch { margin-left:250px; }
+@media(max-width:900px) { body:has(.sidebar) > .language-switch { margin-left:0; } }
+
+@media(max-width:900px) { html[lang="zh-CN"] .calendar::after { content:"左右滑动查看整周"; } }
+
+.dialog-language { padding:8px 0 16px; text-align:right; } .dialog-language select { width:auto; display:inline-block; padding:6px; }
+
+.file-input { position:absolute; width:1px!important; height:1px; opacity:0; } .file-input:focus + #file-name { outline:2px solid #236858; }

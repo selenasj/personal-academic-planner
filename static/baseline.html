@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Basic Chat Planner · Comparison</title>
+  <link rel="stylesheet" href="/baseline.css">
+  <script src="/baseline.js" defer></script>
+<link rel="stylesheet" href="/i18n.css"><script defer src="/i18n.js"></script></head>
+<body data-token="PLANNER_TOKEN" data-configured="BASELINE_CONFIGURED">
+  <header>
+    <div><strong>Basic Chat Planner</strong><small>Text-only comparison condition · AI101 study</small></div>
+    <a href="/">Open the interactive planner</a>
+  </header>
+  <main>
+    <aside>
+      <p class="eyebrow">Same synthetic profile</p>
+      <h1>A basic chat for planning</h1>
+      <p>The model receives the v1.1 courses, tasks, available times, preferences, and approved starting plan. The simulation clock is 14 October 2026, 20:00 in Singapore.</p>
+      <div class="notice"><strong>Comparison condition</strong><p>This is a text conversation. It has no plan approval screen or saved long-term memory. A reply is advice, not an update to the interactive planner.</p></div>
+      <p id="model-status" class="status" role="status"></p>
+      <div class="tools"><button id="reset" type="button">Reset conversation</button><button id="export" type="button">Export transcript</button></div>
+      <small>Reset before each participant and task condition. The transcript remains in this tab until exported or reset.</small>
+    </aside>
+    <section class="chat" aria-label="Basic chat conversation">
+      <div class="chat-heading"><h2>Conversation</h2><span>One question at a time</span></div>
+      <div id="messages" class="messages" aria-live="polite"><p class="empty">Ask about the sample study plan or paste a task from the study sheet.</p></div>
+      <form id="chat-form">
+        <label for="message">Your message</label>
+        <textarea id="message" rows="3" maxlength="2000" placeholder="Describe the change you need..." required></textarea>
+        <div class="form-actions"><p id="error" role="alert"></p><button id="send" type="submit">Send message</button></div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
