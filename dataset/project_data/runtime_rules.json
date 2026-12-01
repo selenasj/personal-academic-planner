@@ -1,0 +1,25 @@
+{
+  "dataset_version": "portfolio-1.0",
+  "synthetic": true,
+  "timezone": "Asia/Singapore",
+  "scenario_time": "2026-10-14T20:00:00+08:00",
+  "time_rules": {
+    "intervals": "Intervals are start-inclusive and end-exclusive; adjacent sessions are allowed.",
+    "availability": "Merge available windows, subtract blocked windows and fixed classes, then schedule only in the remaining time.",
+    "grid_minutes": 15,
+    "minimum_session_minutes": 30
+  },
+  "workload_rules": {
+    "remaining_hours": "Calculate remaining effort from the stated estimate and progress, rounded up once to the next quarter hour.",
+    "coverage": "Future sessions must cover the checked remaining work without silently dropping or adding effort."
+  },
+  "preference_rules": {
+    "hard": "Availability, no overlap, fixed classes, deadlines, and weekly capacity cannot be relaxed silently.",
+    "soft": "Time-of-day, session-length, and completion-buffer preferences may be violated only when clearly shown."
+  },
+  "approval_rules": {
+    "proposal": "A proposed plan remains separate from the approved plan.",
+    "approval": "Commit only the inspected valid proposal after explicit approval of its current revision.",
+    "memory": "Saving a long-term preference requires separate approval and does not silently rewrite the approved plan."
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "plan_id": "BASELINE_V1",
+  "status": "approved",
+  "approved_at": "2026-10-14T20:00:00+08:00",
+  "timezone": "Asia/Singapore",
+  "weekly_hour_limit": 15,
+  "sessions": [
+    {
+      "session_id": "PS01",
+      "task_id": "T08",
+      "date": "2026-10-15",
+      "start_time": "09:00",
+      "end_time": "11:00",
+      "planned_hours": 2,
+      "reason": "Complete low-effort quiz revision before its deadline"
+    },
+    {
+      "session_id": "PS02",
+      "task_id": "T03",
+      "date": "2026-10-16",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "planned_hours": 2,
+      "reason": "Begin high-priority exam revision early"
+    },
+    {
+      "session_id": "PS03",
+      "task_id": "T05",
+      "date": "2026-10-17",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "planned_hours": 2,
+      "reason": "Advance the assignment before the final week"
+    },
+    {
+      "session_id": "PS04",
+      "task_id": "T01",
+      "date": "2026-10-18",
+      "start_time": "10:00",
+      "end_time": "12:00",
+      "planned_hours": 2,
+      "reason": "Start the AI101 prototype in a longer weekend block"
+    },
+    {
+      "session_id": "PS05",
+      "task_id": "T06",
+      "date": "2026-10-19",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "planned_hours": 2,
+      "reason": "Finish meeting preparation before the next-day deadline"
+    },
+    {
+      "session_id": "PS06",
+      "task_id": "T03",
+      "date": "2026-10-20",
+      "start_time": "09:00",
+      "end_time": "11:00",
+      "planned_hours": 2,
+      "reason": "Continue high-priority exam revision"
+    },
+    {
+      "session_id": "PS07",
+      "task_id": "T01",
+      "date": "2026-10-21",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "planned_hours": 2,
+      "reason": "Continue prototype implementation"
+    },
+    {
+      "session_id": "PS08",
+      "task_id": "T04",
+      "date": "2026-10-21",
+      "start_time": "21:00",
+      "end_time": "22:00",
+      "planned_hours": 1,
+      "reason": "Use the remaining available hour for assignment setup"
+    },
+    {
+      "session_id": "PS09",
+      "task_id": "T03",
+      "date": "2026-10-22",
+      "start_time": "09:00",
+      "end_time": "11:00",
+      "planned_hours": 2,
+      "reason": "Complete the final exam revision block before the deadline"
+    },
+    {
+      "session_id": "PS10",
+      "task_id": "T05",
+      "date": "2026-10-23",
+      "start_time": "19:00",
+      "end_time": "20:00",
+      "planned_hours": 1,
+      "reason": "Finish the remaining assignment work before submission"
+    },
+    {
+      "session_id": "PS11",
+      "task_id": "T04",
+      "date": "2026-10-24",
+      "start_time": "14:00",
+      "end_time": "17:00",
+      "planned_hours": 3,
+      "reason": "Use a weekend block for the larger assignment"
+    },
+    {
+      "session_id": "PS12",
+      "task_id": "T01",
+      "date": "2026-10-25",
+      "start_time": "10:00",
+      "end_time": "12:00",
+      "planned_hours": 2,
+      "reason": "Finish the prototype before the deadline"
+    },
+    {
+      "session_id": "PS13",
+      "task_id": "T02",
+      "date": "2026-10-26",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "planned_hours": 2,
+      "reason": "Prepare study materials after prototype completion"
+    },
+    {
+      "session_id": "PS14",
+      "task_id": "T04",
+      "date": "2026-10-27",
+      "start_time": "09:00",
+      "end_time": "11:00",
+      "planned_hours": 2,
+      "reason": "Complete Assignment 2 before its deadline"
+    },
+    {
+      "session_id": "PS15",
+      "task_id": "T02",
+      "date": "2026-10-28",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "planned_hours": 2,
+      "reason": "Complete user study preparation"
+    },
+    {
+      "session_id": "PS16",
+      "task_id": "T07",
+      "date": "2026-10-29",
+      "start_time": "09:00",
+      "end_time": "11:00",
+      "planned_hours": 2,
+      "reason": "Start the demonstration video before the final week"
+    },
+    {
+      "session_id": "PS17",
+      "task_id": "T07",
+      "date": "2026-10-30",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "planned_hours": 2,
+      "reason": "Complete the demonstration video draft"
+    }
+  ],
+  "dataset_version": "1.1",
+  "revision": 1,
+  "snapshot_at": "2026-10-14T20:00:00+08:00",
+  "completed_session_ids": [],
+  "hard_feasible": true,
+  "known_soft_exceptions": [
+    {
+      "rule_id": "P01",
+      "session_ids": [
+        "PS01",
+        "PS03",
+        "PS04",
+        "PS06",
+        "PS09",
+        "PS11",
+        "PS12",
+        "PS14",
+        "PS16"
+      ],
+      "reason": "Approved baseline uses daytime availability despite evening preference."
+    },
+    {
+      "rule_id": "P02",
+      "session_ids": [
+        "PS11"
+      ],
+      "actual_hours": 3,
+      "preferred_max_hours": 2,
+      "reason": "Approved 3h session; preference, not a hard maximum."
+    },
+    {
+      "rule_id": "P03",
+      "task_ids": [
+        "T01"
+      ],
+      "actual_completion": "2026-10-25T12:00:00+08:00",
+      "preferred_latest_completion": "2026-10-24T23:59:00+08:00",
+      "reason": "Already lacks the preferred full 48h buffer; S03 did not newly create this shortfall."
+    },
+    {
+      "rule_id": "P02",
+      "session_ids": [
+        "PS07",
+        "PS08"
+      ],
+      "continuous_block_hours": 3,
+      "reason": "Adjacent sessions also form a three-hour continuous study block; a strict future two-hour limit must repair this as well."
+    }
+  ]
+}

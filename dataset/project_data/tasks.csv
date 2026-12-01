@@ -1,0 +1,9 @@
+task_id,course_id,title,type,deadline,estimated_hours,progress_percent,priority,status
+T01,AI101,Project Prototype,Project,2026-10-26 23:59,8,25,Medium,In Progress
+T02,AI101,User Study Preparation,Assignment,2026-10-29 23:59,4,0,Medium,Not Started
+T03,DS202,Midterm Revision,Exam,2026-10-23 18:00,7,15,High,In Progress
+T04,DS202,Assignment 2,Assignment,2026-10-28 23:59,6,0,Medium,Not Started
+T05,BUS303,Individual Assignment,Assignment,2026-10-24 23:59,5,40,Medium,In Progress
+T06,BUS303,Group Meeting Preparation,Preparation,2026-10-20 17:00,4,50,Low,In Progress
+T07,AI101,Demo Video,Project,2026-11-03 17:00,4,0,Medium,Not Started
+T08,DS202,Weekly Quiz Revision,Quiz,2026-10-19 23:59,2,0,Low,Not Started

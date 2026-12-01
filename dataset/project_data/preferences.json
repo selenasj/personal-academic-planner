@@ -1,0 +1,74 @@
+{
+  "profile_id": "SYNTHETIC_STUDENT_01",
+  "timezone": "Asia/Singapore",
+  "goal": {
+    "description": "Complete all required coursework on time while giving higher-priority work enough review time",
+    "status": "user_approved"
+  },
+  "weekly_study_hour_limit": 15,
+  "course_priorities": [
+    {
+      "course_id": "AI101",
+      "priority": "Medium"
+    },
+    {
+      "course_id": "DS202",
+      "priority": "High"
+    },
+    {
+      "course_id": "BUS303",
+      "priority": "Medium"
+    }
+  ],
+  "hard_constraints": [
+    {
+      "constraint_id": "HC01",
+      "type": "class_overlap",
+      "description": "Do not schedule study tasks during fixed class times",
+      "scope": "long_term"
+    },
+    {
+      "constraint_id": "HC02",
+      "type": "deadline",
+      "description": "Required tasks must be completed before their deadlines",
+      "scope": "long_term"
+    },
+    {
+      "constraint_id": "HC03",
+      "type": "weekly_capacity",
+      "description": "Do not schedule more than 15 study hours in one week",
+      "value_hours": 15,
+      "scope": "long_term"
+    }
+  ],
+  "preferences": [
+    {
+      "preference_id": "P01",
+      "type": "time_of_day",
+      "description": "Prefer evening study sessions",
+      "scope": "long_term",
+      "memory_status": "approved"
+    },
+    {
+      "preference_id": "P02",
+      "type": "session_length",
+      "description": "Prefer study sessions no longer than two hours",
+      "value_hours": 2,
+      "scope": "long_term",
+      "memory_status": "approved"
+    },
+    {
+      "preference_id": "P03",
+      "type": "completion_buffer",
+      "description": "Prefer completing major projects two days before the deadline",
+      "value_days": 2,
+      "scope": "long_term",
+      "memory_status": "approved"
+    }
+  ],
+  "memory_policy": {
+    "temporary_changes_are_session_only": true,
+    "ask_before_saving_new_preferences": true,
+    "allow_user_to_view_edit_delete_memory": true
+  }
+}
