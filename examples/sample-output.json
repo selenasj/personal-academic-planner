@@ -1,0 +1,14 @@
+{
+  "example_type": "checked_interpretation",
+  "synthetic": true,
+  "request": "I cannot study on Wednesday, 21 October 2026, from 7 pm to 10 pm. This is only for that date.",
+  "interpretation": {
+    "kind": "unavailable",
+    "date": "2026-10-21",
+    "start_time": "19:00",
+    "end_time": "22:00",
+    "temporary": true
+  },
+  "boundary": "The model or focused local rule may produce a candidate interpretation. Python checks the literal date, time range, one-date scope, and schedule constraints before any proposal can be shown.",
+  "state_change": "none_before_explicit_approval"
+}
