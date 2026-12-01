@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <rect width="1000" height="1000" fill="#f7faf8"/>
+  <style>
+    .title{font:700 30px Arial,sans-serif;fill:#173f38}.label{font:700 19px Arial,sans-serif;fill:#173f38}.body{font:15px Arial,sans-serif;fill:#35524d}.box{fill:#fff;stroke:#7aa69e;stroke-width:2;rx:16}.guard{fill:#fff8e8;stroke:#d8a84f;stroke-width:2;rx:16}.arrow{stroke:#4c7c74;stroke-width:3;fill:none;marker-end:url(#end)}
+  </style>
+  <defs><marker id="end" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#4c7c74"/></marker></defs>
+  <text x="55" y="65" class="title">Personal Academic Planner</text>
+  <text x="55" y="102" class="body">Human-in-the-loop scheduling and approval workflow</text>
+  <rect x="55" y="150" width="250" height="145" class="box"/><text x="80" y="193" class="label">1. Student input</text><text x="80" y="230" class="body">Tasks, deadlines,</text><text x="80" y="258" class="body">availability, preferences</text>
+  <rect x="375" y="150" width="250" height="145" class="box"/><text x="400" y="193" class="label">2. Optional LLM</text><text x="400" y="230" class="body">Extracts one explicit</text><text x="400" y="258" class="body">single-date change</text>
+  <rect x="695" y="150" width="250" height="145" class="guard"/><text x="720" y="193" class="label">3. Python checks</text><text x="720" y="230" class="body">Validates date, time,</text><text x="720" y="258" class="body">scope and constraints</text>
+  <path d="M305 222 H375" class="arrow"/><path d="M625 222 H695" class="arrow"/>
+  <rect x="695" y="400" width="250" height="145" class="box"/><text x="720" y="443" class="label">4. Repair options</text><text x="720" y="480" class="body">Checked, editable</text><text x="720" y="508" class="body">proposals and trade-offs</text>
+  <rect x="375" y="400" width="250" height="145" class="guard"/><text x="400" y="443" class="label">5. User decision</text><text x="400" y="480" class="body">Approve or reject</text><text x="400" y="508" class="body">the selected version</text>
+  <rect x="55" y="400" width="250" height="145" class="box"/><text x="80" y="443" class="label">6. Approved state</text><text x="80" y="480" class="body">Plan and preferences</text><text x="80" y="508" class="body">saved locally</text>
+  <path d="M820 295 V400" class="arrow"/><path d="M695 472 H625" class="arrow"/><path d="M375 472 H305" class="arrow"/>
+  <rect x="55" y="650" width="890" height="180" class="guard"/><text x="85" y="700" class="label">Safety boundary</text><text x="85" y="744" class="body">The model may interpret a supported request or explain a proposal.</text><text x="85" y="778" class="body">It cannot generate the authoritative schedule, write an approved plan,</text><text x="85" y="812" class="body">save preferences, or bypass explicit user approval.</text>
+</svg>
